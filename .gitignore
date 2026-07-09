@@ -1,0 +1,14 @@
+target/
+Cargo.lock
+.agentwork/
+*.pdb
+NUL
+*.check
+*.rmeta
+*.bmp
+auto_run.out
+auto_run.err
+release_run.out
+release_run.err
+core_demo.out
+core_demo.err

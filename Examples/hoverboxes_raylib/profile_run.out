@@ -1,0 +1,71 @@
+INFO: Initializing raylib 5.6-dev
+INFO: Platform backend: DESKTOP (GLFW)
+INFO: Supported raylib modules:
+INFO:     > rcore:..... loaded (mandatory)
+INFO:     > rlgl:...... loaded (mandatory)
+INFO:     > rshapes:... loaded (optional)
+INFO:     > rtextures:. loaded (optional)
+INFO:     > rtext:..... loaded (optional)
+INFO:     > rmodels:... loaded (optional)
+INFO:     > raudio:.... loaded (optional)
+INFO: DISPLAY: Device initialized successfully
+INFO:     > Display size: 2560 x 1440
+INFO:     > Screen size:  720 x 620
+INFO:     > Render size:  720 x 620
+INFO:     > Viewport offsets: 0, 0
+INFO: GLAD: OpenGL extensions loaded successfully
+INFO: GL: Supported extensions count: 285
+INFO: GL: OpenGL device information:
+INFO:     > Vendor:   ATI Technologies Inc.
+INFO:     > Renderer: Radeon RX 580 Series
+INFO:     > Version:  3.3.0 Core Profile Context 26.1.1.251211
+INFO:     > GLSL:     4.60
+INFO: GL: VAO extension detected, VAO functions loaded successfully
+INFO: GL: NPOT textures extension detected, full NPOT textures supported
+INFO: GL: DXT compressed textures supported
+INFO: GL: ETC2/EAC compressed textures supported
+INFO: PLATFORM: DESKTOP (GLFW - Win32): Initialized successfully
+INFO: TEXTURE: [ID 1] Texture loaded successfully (1x1 | R8G8B8A8 | 1 mipmaps)
+INFO: TEXTURE: [ID 1] Default texture loaded successfully
+INFO: SHADER: [ID 1] Vertex shader compiled successfully
+INFO: SHADER: [ID 2] Fragment shader compiled successfully
+INFO: SHADER: [ID 3] Program shader loaded successfully
+INFO: SHADER: [ID 3] Default shader loaded successfully
+INFO: RLGL: Render batch vertex buffers loaded successfully in RAM (CPU)
+INFO: RLGL: Render batch vertex buffers loaded successfully in VRAM (GPU)
+INFO: RLGL: Default OpenGL state initialized successfully
+INFO: TEXTURE: [ID 2] Texture loaded successfully (128x128 | GRAY_ALPHA | 1 mipmaps)
+INFO: FONT: Default font loaded successfully (224 glyphs)
+INFO: SYSTEM: Working Directory: C:\.Code\Languages\Rust\rlay\Examples\hoverboxes_raylib
+INFO: TIMER: Target time per frame: 16.667 milliseconds
+INFO: FILEIO: [C:\Windows\Fonts\segoeui.ttf] File loaded successfully
+INFO: TEXTURE: [ID 3] Texture loaded successfully (1024x512 | GRAY_ALPHA | 1 mipmaps)
+INFO: FONT: Data loaded successfully (96 pixel size | 95 glyphs)
+INFO: FILEIO: [C:\.Code\Languages\Rust\rlay\Examples\hoverboxes_raylib/idle.png] File saved successfully
+INFO: FILEIO: [C:\.Code\Languages\Rust\rlay\Examples\hoverboxes_raylib/idle.png] Image exported successfully
+INFO: SYSTEM: [C:\.Code\Languages\Rust\rlay\Examples\hoverboxes_raylib/idle.png] Screenshot taken successfully
+box=0 pointer=(168.0,190.0) hovered=Some(0) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+box=1 pointer=(296.0,190.0) hovered=Some(1) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+box=2 pointer=(424.0,190.0) hovered=Some(2) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+box=3 pointer=(552.0,190.0) hovered=Some(3) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+  neighbor box=2 bbox=(x=410.0 y=176.0 w=28.0 h=28.0)
+  neighbor box=4 bbox=(x=154.0 y=304.0 w=28.0 h=28.0)
+INFO: FILEIO: [C:\.Code\Languages\Rust\rlay\Examples\hoverboxes_raylib/hover_box3.png] File saved successfully
+INFO: FILEIO: [C:\.Code\Languages\Rust\rlay\Examples\hoverboxes_raylib/hover_box3.png] Image exported successfully
+INFO: SYSTEM: [C:\.Code\Languages\Rust\rlay\Examples\hoverboxes_raylib/hover_box3.png] Screenshot taken successfully
+box=4 pointer=(168.0,318.0) hovered=Some(4) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+box=5 pointer=(296.0,318.0) hovered=Some(5) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+box=6 pointer=(424.0,318.0) hovered=Some(6) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+box=7 pointer=(552.0,318.0) hovered=Some(7) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+box=8 pointer=(168.0,446.0) hovered=Some(8) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+box=9 pointer=(296.0,446.0) hovered=Some(9) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+box=10 pointer=(424.0,446.0) hovered=Some(10) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+INFO: FILEIO: [C:\.Code\Languages\Rust\rlay\Examples\hoverboxes_raylib/hover_box10.png] File saved successfully
+INFO: FILEIO: [C:\.Code\Languages\Rust\rlay\Examples\hoverboxes_raylib/hover_box10.png] Image exported successfully
+INFO: SYSTEM: [C:\.Code\Languages\Rust\rlay\Examples\hoverboxes_raylib/hover_box10.png] Screenshot taken successfully
+box=11 pointer=(552.0,446.0) hovered=Some(11) idle_size=(28.0,28.0) hovered_size=(56.0,56.0)
+profile (last 120 frames, hover sweep active): rlay layout avg 28us max 46us | render avg 16476us max 16849us
+INFO: TEXTURE: [ID 2] Unloaded texture data from VRAM (GPU)
+INFO: SHADER: [ID 3] Default shader unloaded successfully
+INFO: TEXTURE: [ID 1] Default texture unloaded successfully
+INFO: Window closed successfully

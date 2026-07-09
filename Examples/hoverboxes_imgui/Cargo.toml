@@ -1,0 +1,12 @@
+[package]
+name = "hoverboxes_imgui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rlay = { path = "../../Dev/rlay", features = ["renderer_imgui"] }
+imgui = "0.12"
+imgui-winit-support = "0.12"
+imgui-glium-renderer = "0.12"
+glium = "0.34"
+winit = "0.29"

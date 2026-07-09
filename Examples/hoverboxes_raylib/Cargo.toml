@@ -1,0 +1,8 @@
+[package]
+name = "hoverboxes_raylib"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rlay = { path = "../../Dev/rlay", features = ["renderer_raylib", "debug_view"] }
+raylib = "5.5"

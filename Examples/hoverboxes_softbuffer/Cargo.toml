@@ -1,0 +1,14 @@
+[package]
+name = "hoverboxes_softbuffer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rlay = { path = "../../Dev/rlay", features = ["renderer_softbuffer"] }
+softbuffer = "0.4"
+winit = "0.30"
+
+# The CPU rasterizer's per-pixel hot loops live in the rlay lib — optimize it even in dev builds
+# (~10x faster frames while keeping this app's own code debuggable).
+[profile.dev.package.rlay]
+opt-level = 3
